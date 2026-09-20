@@ -1,0 +1,38 @@
+# The vendor-incident handover kit
+
+When Google Workspace is having trouble, your helpdesk needs more than a red light. It needs to know what the vendor reported, what your team has checked and what employees should do next.
+
+This kit gives an IT team or MSP a small, editable starting point. No registration is needed to read or copy the templates for your own internal operations.
+
+## Start with a working example
+
+[Open the Google Workspace, Slack, Zoom and Duo board](https://outagedeck.com/stack?p=google-workspace,slack,zoom,duo&utm_source=github&utm_medium=kit&utm_campaign=it_handover_sep2026).
+
+The board shows vendor-published information, not checks against your accounts. Open each source and check the timestamp before using it in a client update. This is an example stack, not a claim that all four vendors are involved in an incident.
+
+1. Fill in [your coverage map](COVERAGE-MAP.md). Record the gaps as well as the vendors you can watch.
+2. Put [the triage runbook](TRIAGE-RUNBOOK.md) in the place your service desk already uses.
+3. Adapt [the employee messages](EMPLOYEE-MESSAGES.md) to what you have actually verified.
+4. Run [the handover exercise](HANDOVER-EXERCISE.md) before relying on the process.
+
+## Want the setup done with you?
+
+OutageDeck's Business plan is $199 USD per month and includes hands-on onboarding and alert setup. For this package, we help map up to five client stacks, configure agreed alert destinations and prepare a short incident runbook. Client labels can be anonymous. Do not send passwords, webhook secrets or private incident details by email.
+
+**[Email your vendor list for a coverage check](mailto:hello@outagedeck.com?subject=IT%20handover%20setup&body=Vendors%3A%0A%0ANumber%20of%20client%20stacks%3A%0A%0AAlert%20destination%20type%20%28no%20secrets%29%3A%0A%0AExisting%20workflow%3A).** We will confirm coverage, scope and setup timing in writing before you purchase. A sales call is not required.
+
+[Compare the current plans and checkout terms](https://outagedeck.com/pricing?utm_source=github&utm_medium=kit&utm_campaign=it_handover_sep2026). Starter is $19/month for smaller routing needs, and Pro is $49/month. You do not need Business merely to watch these example vendors. Prices were checked on September 20, 2026; checkout displays current prices, tax and billing terms.
+
+The subscription renews monthly unless canceled. Existing new-subscription refund terms apply. This package does not include 24/7 incident response, a recovery guarantee, custom product development or an unlimited consulting retainer. Delivery timing is agreed before payment.
+
+## Coverage is not universal
+
+At publication, the public OutageDeck catalogue includes Google Workspace, Slack, Zoom and Cisco Duo. Microsoft 365 and Okta are not listed in that catalogue. Do not assume Azure coverage means Microsoft 365 tenant health. Check [the current directory](https://outagedeck.com/providers) for changes and record anything outside it as unverified until reviewed.
+
+OutageDeck polls vendor-published sources on a ten-minute schedule. Vendors can publish late or omit a problem. Your own login, network and application checks remain necessary. A green public status is not proof that your client is unaffected.
+
+## Who made this?
+
+Kerolos Atallah, founder of [OutageDeck](https://outagedeck.com). Prepared with AI assistance and checked against the public product and documented capabilities. Examples are fictional. This is a reusable operating template, not evidence of customer results or a tested integration with a particular PSA.
+
+You may copy and adapt these original templates for your internal business operations and client handovers. Vendor names identify services only; no endorsement is implied.
