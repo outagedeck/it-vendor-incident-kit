@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout failed. Is Stripe down? | OutageDeck IT handover kit</title>
+<meta name="description" content="A 25-second service desk exercise. Check the failed step, compare vendor reports with your logs and give the customer a time for the next update.">
+<meta property="og:image" content="https://outagedeck.github.io/it-vendor-incident-kit/poster.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#101c31;font:17px/1.55 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:4vh 5%;display:grid;grid-template-columns:1.4fr 1fr;gap:7%;align-items:center}
+a{color:#155884;text-underline-offset:4px}header{font-size:15px;font-weight:700;letter-spacing:.02em}
+h1{font-size:clamp(36px,4.4vw,60px);line-height:1.08;letter-spacing:-.045em;margin:.55em 0 .35em}
+blockquote{margin:1em 0;background:white;padding:1em 1.2em;border-left:4px solid #159874;border-radius:0 14px 14px 0}
+small,figcaption{font-size:14px;color:#47576e}figure{margin:0;text-align:center}video{display:block;max-height:78vh;width:100%;aspect-ratio:9/16;object-fit:contain;background:#101c31;border-radius:20px;margin-bottom:12px}
+details{margin-top:1.4em}summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){main{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding:24px 6%}article{display:contents}figure{order:1;max-width:320px;align-self:center;width:100%}section{order:2}h1{margin:0}video{max-height:62vh}}
+</style>
+<main>
+<article>
+<header>OutageDeck &nbsp; / &nbsp; IT handover kit</header>
+<h1>“Checkout failed. Is Stripe down?”</h1>
+<section>
+<p>Before you blame the payment provider, find the last step that worked. Did the customer sign in? Did the payment request reach Stripe?</p>
+<p>Compare your logs with the <a href="https://outagedeck.com/stack?p=stripe%2Cvercel%2Cauth0&amp;utm_source=github&amp;utm_medium=kit&amp;utm_campaign=checkout_reply_kit">example vendor board</a>. A public report alone can’t tell you what happened to this customer.</p>
+<strong>Try this first reply</strong>
+<blockquote>We’re checking checkout errors against vendor reports and our logs. We’ll update you by 14:30 UTC.</blockquote>
+<small>Use a time you can meet. This ticket is fictional.</small>
+<p><a href="https://github.com/outagedeck/it-vendor-incident-kit/blob/main/TRIAGE-RUNBOOK.md">Open the triage runbook</a> &nbsp; · &nbsp; <a href="https://github.com/outagedeck/it-vendor-incident-kit">Get the kit</a></p>
+<details><summary>Video transcript</summary>
+<p>“Checkout failed. Is Stripe down?” What can you say before you know the cause?</p>
+<p>Start with the vendor reports. Stripe for payments, Vercel for hosting, Auth0 for sign-in.</p>
+<p>Match the time and the service. Which step failed? What do the logs say? Who else is affected? A vendor alert is only a clue.</p>
+<p>Give the customer a next update. “We’re checking checkout errors against vendor reports and our logs. We’ll update you by 14:30 UTC.”</p>
+<p>Which vendors run your checkout? Build your board. Share it with the next shift.</p></details>
+</section>
+</article>
+<figure><video controls playsinline preload="metadata" poster="poster.jpg" aria-label="Checkout triage example with on-screen text and instrumental music" src="checkout.mp4"></video><figcaption>25 seconds · Music and on-screen text · <a href="checkout.mp4" download>Download MP4</a></figcaption></figure>
+</main>
+</html>

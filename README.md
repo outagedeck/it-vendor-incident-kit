@@ -4,6 +4,12 @@ When Google Workspace is having trouble, your helpdesk needs more than a red lig
 
 This kit gives an IT team or MSP a small, editable starting point. No registration is needed to read or copy the templates for your own internal operations.
 
+## A 25-second checkout exercise
+
+“Checkout failed. Is Stripe down?” Find the last step that worked, compare vendor reports with your logs and write a first reply that gives the customer a time for the next update.
+
+[Watch or download the video with music](https://raw.githubusercontent.com/outagedeck/it-vendor-incident-kit/main/docs/checkout.mp4) · [Open the example board](https://outagedeck.com/stack?p=stripe%2Cvercel%2Cauth0&utm_source=github&utm_medium=kit&utm_campaign=checkout_reply_kit)
+
 ## Start with a working example
 
 [Open the Google Workspace, Slack, Zoom and Duo board](https://outagedeck.com/stack?p=google-workspace,slack,zoom,duo&utm_source=github&utm_medium=kit&utm_campaign=it_handover_sep2026).
