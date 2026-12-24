@@ -8,7 +8,7 @@ This kit gives an IT team or MSP a small, editable starting point. No registrati
 
 “Checkout failed. Is Stripe down?” Find the last step that worked, compare vendor reports with your logs and write a first reply that gives the customer a time for the next update.
 
-[Watch or download the video with music](https://raw.githubusercontent.com/outagedeck/it-vendor-incident-kit/main/docs/checkout.mp4) · [Open the example board](https://outagedeck.com/stack?p=stripe%2Cvercel%2Cauth0&utm_source=github&utm_medium=kit&utm_campaign=checkout_reply_kit)
+[Watch the video with music](https://outagedeck.github.io/it-vendor-incident-kit/) · [Download MP4](https://outagedeck.github.io/it-vendor-incident-kit/checkout.mp4) · [Open the example board](https://outagedeck.com/stack?p=stripe%2Cvercel%2Cauth0&utm_source=github&utm_medium=kit&utm_campaign=checkout_reply_kit)
 
 ## Start with a working example
 
