@@ -4,6 +4,10 @@ When Google Workspace is having trouble, your helpdesk needs more than a red lig
 
 This kit gives an IT team or MSP a small, editable starting point. No registration is needed to read or copy the templates for your own internal operations.
 
+## Practice the first three minutes of a Drive incident
+
+[Choose your first check](https://outagedeck.github.io/it-vendor-incident-kit/drive.html), adapt the employee update and test a Google Workspace alert before your next shift.
+
 ## A 25-second checkout exercise
 
 “Checkout failed. Is Stripe down?” Find the last step that worked, compare vendor reports with your logs and write a first reply that gives the customer a time for the next update.

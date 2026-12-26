@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Drive access denied or outage? A help desk drill | OutageDeck</title>
+<meta name="description" content="Practice triaging three Google Drive tickets. Choose a first check, compare the evidence and take a sample employee update back to your service desk.">
+<link rel="canonical" href="https://outagedeck.github.io/it-vendor-incident-kit/drive.html">
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 5% 64px;background:#f3f6fb;color:#10213a;font:18px/1.55 system-ui,sans-serif}main{max-width:680px;margin:auto}header,small{font:15px/1.6 monospace;color:#53627a}h1{font-size:clamp(34px,6vw,52px);line-height:1.08;letter-spacing:-.04em;margin:.55em 0}h2{font-size:23px;margin:32px 0 12px}details,blockquote{margin:10px 0;padding:16px 20px;background:white;border-radius:12px;border:1px solid #ccd7e5}summary{cursor:pointer;font-weight:650}a{color:#0f4c81;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid #0f4c81;outline-offset:4px}.button{display:inline-block;background:#0f172a;color:white;border-radius:26px;padding:12px 20px;text-decoration:none;font-weight:650}details p{margin-bottom:0}footer{margin-top:40px;font-size:16px}
+</style>
+<main>
+<header>OutageDeck / Service desk drill 02</header>
+<h1>Three teams just lost access to Google Drive. Do you warn everyone?</h1>
+<small>Practice scenario · Fictional tickets · UTC</small>
+<blockquote>09:01 &nbsp; Sales can’t open a quote.<br>09:02 &nbsp; Finance can’t edit a budget.<br>09:03 &nbsp; Support can’t read a handover.</blockquote>
+<h2>Pick your first move</h2>
+<details><summary>Check whether the files share a folder</summary><p>They do. All three people can still open files elsewhere. Ask the folder owner to check recent permission changes. In this exercise, someone removed a group from the folder at 09:00. Confirm access with the affected people after the owner restores the intended permissions.</p></details>
+<details><summary>Check Google’s public incident history</summary><p>Useful if the timing and affected service match. A quiet feed can miss a new problem, and an incident elsewhere might be unrelated. Try opening a file outside the affected folder with the same account.</p></details>
+<details><summary>Send a company-wide outage notice</summary><p>Hold that message. Three departments can share a single folder. Start with the people who reported the problem and widen the notice if you find wider impact.</p></details>
+<h2>What to tell the people waiting</h2>
+<blockquote>We’ve traced the three reports to one shared folder. We’re checking its permissions with the owner. If files outside that folder also fail, let us know. We’ll update you by 09:20 UTC.</blockquote>
+<h2>Try one alert before your next shift</h2>
+<p>Compare the <a href="https://outagedeck.com/services/google-drive?utm_source=github&amp;utm_medium=kit&amp;utm_campaign=drive_setup_kit">Drive timeline</a> with your own checks. OutageDeck reads Google’s public updates. It can’t see a change to your folder permissions.</p>
+<p>Choose “Set up free alerts”, sign in and create an email alert for Google Workspace. Use “Send test” and check the inbox your team monitors. That tests delivery even on a quiet day.</p>
+<a class="button" href="https://outagedeck.com/alerts/google-workspace?utm_source=github&amp;utm_medium=kit&amp;utm_campaign=drive_setup_kit">Open Google Workspace alerts</a>
+<p>Need help with a different service? <a href="mailto:hello@outagedeck.com?subject=Help%20with%20a%20service%20desk%20alert">Email Kerolos</a> with its public name and where you want the alert to go. Please leave out client names, file links and credentials.</p>
+<footer><a href="./">Try the checkout drill</a></footer>
+</main>
+</html>
