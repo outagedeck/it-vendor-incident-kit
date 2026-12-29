@@ -50,3 +50,7 @@ OutageDeck polls vendor-published sources on a ten-minute schedule. Vendors can 
 Kerolos Atallah, founder of [OutageDeck](https://outagedeck.com). Prepared with AI assistance and checked against the public product and documented capabilities. Examples are fictional. This is a reusable operating template, not evidence of customer results or a tested integration with a particular PSA.
 
 You may copy and adapt these original templates for your internal business operations and client handovers. Vendor names identify services only; no endorsement is implied.
+
+## Weekly reliability notes
+
+[December 21 to 27, 2026. Nine vendor incidents crossed the weekly handover](weekly/2026-12-21.md)
