@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overlapping incident time calculator | OutageDeck</title>
+<meta name="description" content="Merge overlapping outage windows for one service. Calculate unique downtime and copy a clean handover note without uploading ticket data.">
+<link rel="canonical" href="https://outagedeck.github.io/it-vendor-incident-kit/overlap.html">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#10213a;font:17px/1.55 system-ui,sans-serif}main{margin:auto;max-width:840px;padding:5vh 5%}
+a{color:#0f4c81;text-underline-offset:4px}header{font-weight:700}h1{font-size:clamp(33px,5vw,50px);line-height:1.08;letter-spacing:-.04em;margin-bottom:12px}
+p,small{color:#53627a}form{background:white;border:1px solid #d3deeb;padding:24px;border-radius:16px;margin:26px 0}
+.fields{display:grid;grid-template-columns:1fr;gap:14px}label{font-weight:600;font-size:15px}textarea,button{font:inherit;border:1px solid #9bb0c7;border-radius:8px;background:white;color:inherit;padding:10px;width:100%;margin-top:6px}
+output{display:block;font:600 21px/1.55 ui-monospace,monospace;margin:22px 0 12px;overflow-wrap:anywhere}
+button{background:#0f172a;color:white;width:auto;cursor:pointer;padding:10px 20px}button:disabled{opacity:.6}#info{display:block;margin-top:8px}
+@media(max-width:650px){.fields{grid-template-columns:1fr}form{padding:18px}main{padding-top:24px}}
+</style>
+<main>
+<header>OutageDeck &nbsp; / &nbsp; IT handover kit</header>
+<h1>Did two alerts count the same minutes twice?</h1>
+<p>Combine outages for one service on one day. Use a single time zone. Enter the times your users lost access, even if the vendor kept its incident open longer.</p>
+<form id="calc">
+<label>Start and end times, one interval per line
+<textarea id="times" rows="5" maxlength="6000" spellcheck="false" aria-describedby="help">09:00 09:12
+09:08 09:17</textarea></label>
+<small id="help">Use 24-hour time, separated by a space. Split overnight incidents at midnight. End the first day at 24:00 and start the next at 00:00. Only enter times. Everything stays in this tab.</small>
+<output id="result" for="times" aria-live="polite"></output>
+<button type="button" id="copy" hidden>Copy handover note</button><small id="info" role="status"></small>
+<noscript>Sort intervals by start time and combine any that overlap before adding up the minutes.</noscript>
+</form>
+<h2>How to read the result</h2>
+<p>One alert ran from 09:00 to 09:12. Another ran from 09:08 to 09:17. Adding them gives 21 minutes, but both cover the same four minutes. The service was unavailable for 17 minutes.</p>
+<p>Keep unrelated services and different customer groups separate. Compare the result with your <a href="https://outagedeck.com/uptime-calculator">uptime target</a> after checking which exclusions apply to your agreement.</p>
+<h2>Check the vendor timeline</h2>
+<p><a href="https://outagedeck.com/stack?utm_source=github&amp;utm_medium=kit&amp;utm_campaign=budget_handoff">Check your vendors together</a> and record the source alongside the start and end of your own impact. For an exercise, <a href="drive.html">practice a Drive incident</a>.</p>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const form=el('calc'),copy=el('copy'),result=el('result');
+function update(){
+  const ranges=[];
+  let sum=0;
+  el('info').textContent='';
+  copy.disabled=true;
+  for(const [i,line] of el('times').value.split(/\n/).entries()){
+    if(!line.trim())continue;
+    const pair=line.trim().split(/\s+/);
+    const time=pair.map(t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t)?Number(t.slice(0,2))*60+Number(t.slice(3)):t==='24:00'?1440:NaN);
+    if(pair.length!==2 || !(time[0]<time[1])){
+      result.textContent='Check line '+(i+1)+'. Enter an earlier start and later end, like 09:00 09:12.';
+      return;
+    }
+    ranges.push(time);
+    sum+=time[1]-time[0];
+  }
+  if(!ranges.length){result.textContent='Enter at least one interval.';return}
+  const merged=[];
+  for(const [a,b] of ranges.sort((x,y)=>x[0]-y[0])){
+    const prev=merged.at(-1);
+    if(prev && a<=prev[1])prev[1]=Math.max(prev[1],b);
+    else merged.push([a,b]);
+  }
+  const minutes=merged.reduce((total,[a,b])=>total+b-a,0);
+  const clock=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+  result.textContent='Impact: '+minutes+' min. Duplicate time removed: '+(sum-minutes)+' min. Windows: '+merged.map(([a,b])=>clock(a)+' to '+clock(b)).join(', ')+'.';
+  copy.disabled=false;
+}
+form.addEventListener('input',update);
+form.onsubmit=e=>e.preventDefault();
+copy.hidden=false;
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(result.textContent);el('info').textContent='Copied.'}catch{el('info').textContent='Select the result above to copy it manually.'}};
+update();
+</script>
+</html>

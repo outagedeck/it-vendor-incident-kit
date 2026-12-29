@@ -4,6 +4,10 @@ When Google Workspace is having trouble, your helpdesk needs more than a red lig
 
 This kit gives an IT team or MSP a small, editable starting point. No registration is needed to read or copy the templates for your own internal operations.
 
+## Reconcile duplicate outage alerts
+
+[Merge overlapping time windows](https://outagedeck.github.io/it-vendor-incident-kit/overlap.html) for a single service and copy the result into a shift handover. All calculations run in your browser.
+
 ## Practice the first three minutes of a Drive incident
 
 [Choose your first check](https://outagedeck.github.io/it-vendor-incident-kit/drive.html), adapt the employee update and test a Google Workspace alert before your next shift.
