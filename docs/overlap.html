@@ -29,6 +29,11 @@ button{background:#0f172a;color:white;width:auto;cursor:pointer;padding:10px 20p
 <h2>How to read the result</h2>
 <p>One alert ran from 09:00 to 09:12. Another ran from 09:08 to 09:17. Adding them gives 21 minutes, but both cover the same four minutes. The service was unavailable for 17 minutes.</p>
 <p>Keep unrelated services and different customer groups separate. Compare the result with your <a href="https://outagedeck.com/uptime-calculator">uptime target</a> after checking which exclusions apply to your agreement.</p>
+<h2>What if the vendor reports intermittent failures?</h2>
+<p>On December 30, 2026, <a href="https://outagedeck.com/incidents/hashicorp-releases-hashicorp-com-is-unavailable-intermittently-2026-12-30">HashiCorp’s incident record</a> ran from 05:57 to 18:40 UTC. It covered intermittent problems with Releases and Checkpoint. That timeline alone cannot tell you how long a deployment was blocked.</p>
+<p>Suppose a build failed at 10:02 and its next retry succeeded at 10:12. That gives you two observations. If you have no checks between them, record the recovery time as unknown. Only enter a ten-minute delay if the deployment actually waited those ten minutes. Keep that delay separate from customer downtime.</p>
+<h3>Try one release alert</h3>
+<p><a href="https://outagedeck.com/account?stack=hashicorp&amp;services=hashicorp-releases&amp;utm_source=github&amp;utm_medium=kit&amp;utm_campaign=budget_handoff">Open the HashiCorp Releases alert setup</a>. Sign in, check that Releases is selected, choose email and save. Click <strong>Send test</strong> and check the inbox your release team uses. Keep the build log alongside any vendor notice.</p>
 <h2>Check the vendor timeline</h2>
 <p><a href="https://outagedeck.com/stack?utm_source=github&amp;utm_medium=kit&amp;utm_campaign=budget_handoff">Check your vendors together</a> and record the source alongside the start and end of your own impact. For an exercise, <a href="drive.html">practice a Drive incident</a>.</p>
 </main>
