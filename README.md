@@ -53,4 +53,4 @@ You may copy and adapt these original templates for your internal business opera
 
 ## Weekly reliability notes
 
-[December 21 to 27, 2026. Nine vendor incidents crossed the weekly handover](weekly/2026-12-21.md)
+[December 21 to 27, 2026. When a vendor closes an incident after the weekly handover](weekly/2026-12-21.md)
