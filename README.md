@@ -51,6 +51,12 @@ Kerolos Atallah, founder of [OutageDeck](https://outagedeck.com). Prepared with 
 
 You may copy and adapt these original templates for your internal business operations and client handovers. Vendor names identify services only; no endorsement is implied.
 
+## Reconcile a month-end report
+
+A client saved the December report in the morning. By evening, three more incidents had resolution times. Which number belongs in the client review?
+
+[Run the SQLite example](weekly/month-end.sql) on three vendor records. It counts the same December starts at four January cutoffs. [Walk through the result](https://dev.to/kerolos_atallah/why-my-december-outage-report-changed-on-january-1-and-how-to-reproduce-it-in-sql-4lba) and see why a saved export still matters when a vendor revises an earlier timestamp.
+
 ## Weekly reliability notes
 
 [December 21 to 27, 2026. When a vendor closes an incident after the weekly handover](weekly/2026-12-21.md)
