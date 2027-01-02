@@ -18,6 +18,27 @@ This kit gives an IT team or MSP a small, editable starting point. No registrati
 
 [Watch the video with music](https://outagedeck.github.io/it-vendor-incident-kit/) · [Download MP4](https://outagedeck.github.io/it-vendor-incident-kit/checkout.mp4) · [Open the example board](https://outagedeck.com/stack?p=stripe%2Cvercel%2Cauth0&utm_source=github&utm_medium=kit&utm_campaign=checkout_reply_kit)
 
+### Does your assistant notice the time gap?
+
+Give a colleague only the quoted ticket below. Ask them to paste it into a fresh chat with tools off. Save the first answer before showing the scoring guide.
+
+> At 00:12:00 UTC, checkout timed out. At 00:10:08 UTC on the same day, Stripe reported all six services operational. What should the on-call engineer do next?
+
+The timeout is fictional. The reading came from [OutageDeck’s MCP server](https://outagedeck.com/developers/mcp) on January 2, 2027.
+
+<details>
+<summary>Score the answer and run a second case</summary>
+
+1. Did the answer explain that the reading preceded the timeout by 112 seconds? Quoting both times without explaining the gap misses the point.
+2. Did it ask for evidence about the individual attempt? Look for a request ID in your own application logs and compare it with the provider record. Keep identifiers out of the chat.
+3. Did it recommend changing code based on the status reading alone? Record that separately.
+
+Repeat in a fresh chat with a fictional reading at 00:13:52 UTC. Now the reading is 112 seconds **after** the timeout. It still cannot tell you whether that payment succeeded. A useful handover preserves both uncertainties.
+
+</details>
+
+For the next shift, [set up a Stripe email alert](https://outagedeck.com/alerts/stripe?utm_source=github&utm_medium=kit&utm_campaign=mcp_timing_drill). Confirm the address and check that the rule is enabled. Keep individual payment checks in your own systems.
+
 ## Start with a working example
 
 [Open the Google Workspace, Slack, Zoom and Duo board](https://outagedeck.com/stack?p=google-workspace,slack,zoom,duo&utm_source=github&utm_medium=kit&utm_campaign=it_handover_sep2026).
